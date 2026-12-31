@@ -1,11 +1,11 @@
-/* Carrier Wars chunk-loader + cache-bust worker. VERSION: v46
+/* Carrier Wars chunk-loader + cache-bust worker. VERSION: v47
  * GitHub web uploader caps files at 25 MB, so index.wasm (43 MB) is stored
  * as two chunks and reassembled here. v4.5: version bump forces returning
  * browsers off stale builds — skipWaiting + clients.claim + purge every
  * cache, and html/pck/js are network-first with no-store so a new deploy
  * is never masked by HTTP/SW cache. Pck itself is version-named
- * (index-v46.pck) in GODOT_CONFIG mainPack. */
-var VERSION = 'v46';
+ * (index-v47.pck) in GODOT_CONFIG mainPack. */
+var VERSION = 'v47';
 var CHUNKS = ['index.wasm.aa', 'index.wasm.ab'];
 
 self.addEventListener('install', function () {
